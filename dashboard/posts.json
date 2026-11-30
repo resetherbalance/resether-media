@@ -1171,7 +1171,7 @@
   "quality_comments": 0,
   "reset_comments": 0,
   "replied_comments": 0,
-  "avg_watch_s": 1.7,
+  "avg_watch_s": 3.7,
   "day": "Past",
   "boost_ready": false
  },
@@ -1203,7 +1203,7 @@
   "quality_comments": 0,
   "reset_comments": 0,
   "replied_comments": 0,
-  "avg_watch_s": 1.1,
+  "avg_watch_s": 2.3,
   "day": "Past",
   "boost_ready": false
  },
@@ -1217,7 +1217,7 @@
   "batch": 3,
   "approved": true,
   "status": "Scheduled",
-  "day": "Tomorrow"
+  "day": "Today"
  },
  {
   "id": "2026-12-02-B3X1",

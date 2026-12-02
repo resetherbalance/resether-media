@@ -1221,8 +1221,8 @@
   "minutes_late": 0,
   "permalink": "https://www.instagram.com/reel/DgYKXaLBGAk/",
   "removed": false,
-  "reach": 4,
-  "views": 4,
+  "reach": 5,
+  "views": 5,
   "likes": 0,
   "comments": 0,
   "saves": 0,
@@ -1235,8 +1235,8 @@
   "quality_comments": 0,
   "reset_comments": 0,
   "replied_comments": 0,
-  "avg_watch_s": 1.0,
-  "day": "Yesterday",
+  "avg_watch_s": 1.5,
+  "day": "Past",
   "boost_ready": false
  },
  {
@@ -1249,7 +1249,7 @@
   "batch": 3,
   "approved": true,
   "status": "Scheduled",
-  "day": "Tomorrow"
+  "day": "Today"
  },
  {
   "id": "2026-12-04-B3R6",

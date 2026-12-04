@@ -1268,7 +1268,7 @@
   "reset_comments": 0,
   "replied_comments": 0,
   "avg_watch_s": 0.0,
-  "day": "Yesterday"
+  "day": "Past"
  },
  {
   "id": "2026-12-04-B3R6",
@@ -1280,6 +1280,6 @@
   "batch": 3,
   "approved": true,
   "status": "Scheduled",
-  "day": "Tomorrow"
+  "day": "Today"
  }
 ]

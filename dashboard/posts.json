@@ -1267,7 +1267,7 @@
   "quality_comments": 0,
   "reset_comments": 0,
   "replied_comments": 0,
-  "avg_watch_s": 0.0,
+  "avg_watch_s": 19.0,
   "day": "Past"
  },
  {
@@ -1279,7 +1279,27 @@
   "title": "What job are you handing over this week?",
   "batch": 3,
   "approved": true,
-  "status": "Scheduled",
-  "day": "Today"
+  "status": "Posted",
+  "posted_at": "2026-12-05 01:04",
+  "minutes_late": 334,
+  "permalink": "https://www.instagram.com/reel/DgjDm0fO1Rt/",
+  "removed": false,
+  "reach": 5,
+  "views": 6,
+  "likes": 0,
+  "comments": 0,
+  "saves": 0,
+  "shares": 0,
+  "follows": 0,
+  "profile_visits": 0,
+  "interactions": 0,
+  "engagement_rate": 0.0,
+  "comments_from_others": 0,
+  "quality_comments": 0,
+  "reset_comments": 0,
+  "replied_comments": 0,
+  "avg_watch_s": 4.7,
+  "day": "Yesterday",
+  "boost_ready": false
  }
 ]

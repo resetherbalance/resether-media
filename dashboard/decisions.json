@@ -243,5 +243,26 @@
   "what": "Fortnightly Kit newsletter is part of each batch",
   "status": "In force",
   "where": "Your checklist (t6 for 15 Nov)"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "Request",
+  "what": "Batch 4: 8 posts 7-20 Dec, better hooks, more depth, built for saves, shares and comments",
+  "status": "Awaiting approval",
+  "where": "https://claude.ai/artifact/5EJoKWSGe49W6riC2KNZUy"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "Decision",
+  "what": "Batch 4 format: 4 carousels + 4 Reels (14-17s), all original type-led design, no stock or AI images; Mon/Wed/Fri/Sun 19:30",
+  "status": "Proposed",
+  "where": "brand/BATCH4-plan.md"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "Request",
+  "what": "Sylwia to check Account Status recommendations and archive or AI-label the 10 AI-image posts from 3-17 Nov (Instagram AI label rule, 2 Dec)",
+  "status": "Open",
+  "where": "Approval page"
  }
 ]

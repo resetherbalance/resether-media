@@ -18,8 +18,8 @@
   "who": "Automatic",
   "workflow": "Dashboard data",
   "link": "https://github.com/resetherbalance/resether-media/actions/workflows/dash.yml",
-  "last_run": "2026-12-07 15:51",
-  "last_result": "OK"
+  "last_run": "2026-12-07 17:37",
+  "last_result": "Failure"
  },
  {
   "job": "Refresh this dashboard",

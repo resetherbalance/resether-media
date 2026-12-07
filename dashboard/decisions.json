@@ -264,5 +264,12 @@
   "what": "Sylwia to check Account Status recommendations and archive or AI-label the 10 AI-image posts from 3-17 Nov (Instagram AI label rule, 2 Dec)",
   "status": "Open",
   "where": "Approval page"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "Decision",
+  "what": "Batch 4 rebuilt: list-format carousels and 7.5s Reels with proven hook patterns and free-resource/share/follow CTAs. Sylwia posts by hand with trending sound; scheduler not used for Batch 4",
+  "status": "Awaiting approval",
+  "where": "https://claude.ai/artifact/5EJoKWSGe49W6riC2KNZUy"
  }
 ]

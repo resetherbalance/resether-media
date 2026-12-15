@@ -1,202 +1,210 @@
 [
- {
-  "area": "How we're doing",
-  "finding": "Carousels and statics reach almost nobody (0 to 4 accounts each)",
-  "evidence": "9 feed posts, 3 to 13 Nov: average reach about 1.6. Reels average about 70",
-  "action": "Batch 3: all 6 posts are Reels until we pass 500 followers",
-  "when": "Batch 3 (22 Nov)",
-  "status": "Approved for Batch 3"
- },
- {
-  "area": "How we're doing",
-  "finding": "People leave our Reels within 2 to 3 seconds",
-  "evidence": "Average watch 2.0 to 3.0s on 7 of 9 Reels. The one exception, R9 (\"You'd never let your best friend work until 10pm\"), held 5.7s",
-  "action": "Movement and the hook on screen in the first half-second; 6 to 8 second Reels that loop; more unfairness-contrast hooks like R9",
-  "when": "Batch 3",
-  "status": "Approved for Batch 3"
- },
- {
-  "area": "How we're doing",
-  "finding": "No shares, saves or follows from any of 18 posts",
-  "evidence": "Insights 3 to 13 Nov",
-  "action": "End every Reel with a reason to send it (\"Send this to the friend who...\") and a reason to follow (\"Follow for the 90-second version\")",
-  "when": "Batch 3",
-  "status": "Approved for Batch 3"
- },
- {
-  "area": "How we're doing",
-  "finding": "Upload failures made R9 go out 115 minutes late",
-  "evidence": "Instagram rejected two upload attempts on 12 Nov",
-  "action": "Poster now retries a failed upload twice in the same run",
-  "when": "Done, 13 Nov",
-  "status": "Done"
- },
- {
-  "area": "Works for others",
-  "finding": "@life.withkate (491k): text-heavy single-image posts with a strong opinion or a myth set straight",
-  "evidence": "\"I won't stop talking about this\" 6x her usual, 2,419 comments; \"Let's set the record straight\" 4x (API pull, 8 Nov). Her treatment claims are off-limits for us",
-  "action": "Test text-heavy single-image posts and myth posts at 19:30 (T18); hooks in brand/HOOKS-bank-new-topics.md",
-  "when": "From Batch 3, or this week if you approve swaps",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "One confident habit statement and \"what were your first symptoms?\" are the two biggest winners in our niche",
-  "evidence": "423x and 356x on @whatthemenopause (pull of 6 Nov)",
-  "action": "Hooks written for every new topic (nervous system, cortisol, blood sugar, eating, exercise, mitochondria, ferritin, symptoms, research)",
-  "when": "Batch 3, or this week if you approve swaps",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "Asking her about her own experience in the first line",
-  "evidence": "Up to 355x the account's normal engagement (competitor pull, 4 Nov)",
-  "action": "First-line questions in every batch: R6, C6, C9, R16",
-  "when": "Batch 2, 8 to 21 Nov",
-  "status": "In use"
- },
- {
-  "area": "Works for others",
-  "finding": "\"Anyone else?\" recognition Reels with humour",
-  "evidence": "Up to 298x normal",
-  "action": "Two humour Reels per batch: R5, R12",
-  "when": "Batch 2",
-  "status": "In use"
- },
- {
-  "area": "Works for others",
-  "finding": "Comment a keyword to get something useful by DM",
-  "evidence": "36x to 156x normal on @dr_naomipotter",
-  "action": "RESET on our most useful posts: C2, R3, C6, R14",
-  "when": "Batch 1 and 2",
-  "status": "In use"
- },
- {
-  "area": "Works for others",
-  "finding": "The founder's own personal stories",
-  "evidence": "5x to 21x normal",
-  "action": "S2 and R17 went out as stand-ins. Claude asks you questions in chat on Tue 10 Nov at 20:15, works out the approach with you, then writes the post, Reel or Story for Batch 3",
-  "when": "Tue 10 Nov 20:15 chat, then Batch 3",
-  "status": "Scheduled"
- },
- {
-  "area": "Works for others",
-  "finding": "Bold one-line statement graphics",
-  "evidence": "3x to 4x normal (@nedratawwab)",
-  "action": "Statics S1 to S4",
-  "when": "Batch 2",
-  "status": "In use"
- },
- {
-  "area": "Works for others",
-  "finding": "The hook matters more than the format",
-  "evidence": "Median across accounts: Reels 1.07x, statics 1.05x, carousels 0.87x",
-  "action": "Hook rules in the hooks playbook for every post",
-  "when": "Every batch",
-  "status": "In use"
- },
- {
-  "area": "How we're doing",
-  "finding": "Reels reach new people; carousels mostly reach no one yet",
-  "evidence": "Reels R1, R2, R3 reached 143, 76 and 41 accounts; carousels reached 1 to 4 (8 Nov)",
-  "action": "Keep a Reel every day; give carousels a Reel-style first slide and share each to Stories",
-  "when": "Batch 3",
-  "status": "Planned"
- },
- {
-  "area": "How we're doing",
-  "finding": "Distribution is the bottleneck, not the content",
-  "evidence": "6 followers on 8 Nov after 7 posts",
-  "action": "10 outbound comments a day, personal Story shares, fast replies, collab posts",
-  "when": "Now",
-  "status": "Your daily jobs"
- },
- {
-  "area": "How we're doing",
-  "finding": "Viewers leave our Reels early",
-  "evidence": "Average watch time 4.1s (R1), 3.7s (R2), 2.0s (R3) on 16-second Reels (8 Nov)",
-  "action": "Hook in the first 2 seconds, faster cuts (1.5 to 2 seconds a card), loop the ending",
-  "when": "Batch 3",
-  "status": "Planned"
- },
- {
-  "area": "How we're doing",
-  "finding": "Posts went out up to 70 minutes late",
-  "evidence": "GitHub's free timer fires every 40 to 60 minutes",
-  "action": "The poster now waits for the exact slot",
-  "when": "8 Nov",
-  "status": "Done"
- },
- {
-  "area": "To improve",
-  "finding": "Stories are not posting yet",
-  "evidence": "0 Stories so far; the plan says 3 to 5 a day",
-  "action": "Make Story frames with each batch; the scheduler posts them",
-  "when": "Batch 3, or sooner if you approve a set",
-  "status": "Planned"
- },
- {
-  "area": "To improve",
-  "finding": "Trial Reels are locked",
-  "evidence": "Instagram said not enough followers (4 Nov). Needs 1,000 followers and a public account (Adam Mosseri, July 2025); some 2026 guides say 200 for professional accounts",
-  "action": "Claude tries again at 200 followers, then at 1,000, and switches trial Reels on for reach Reels as soon as Instagram allows",
-  "when": "At 200 followers, then 1,000",
-  "status": "Waiting for Instagram"
- },
- {
-  "area": "To improve",
-  "finding": "No collab posts yet",
-  "evidence": "Collabs reach another account's whole audience",
-  "action": "Claude shortlists 5 small accounts (1k to 20k); you send the message",
-  "when": "Batch 3",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "Overload recognition: 'so stressed every little thing sets me off' told as one small real moment (viral watch 15 Nov)",
-  "evidence": "@melrobbins Reel 10 Nov, 92,783 likes+comments, 8.9x her median (instagram.com/reel/DfkCIp7kZf1). @nedratawwab one-line truth posts 3.6 to 5.4x median.",
-  "action": "Viral bet for the next batch: It was never about the dishwasher. / You're not short-tempered. It's 7pm and you're still on duty.",
-  "when": "Batch 3",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "'The test every woman should ask about' plus a comment keyword (viral watch 15 Nov). Ours: GP-question framing + RESET. NEEDS SECOND READ",
-  "evidence": "@melrobbins two Reels 11 and 12 Nov, 225,655 and 143,559 likes+comments, 21.5x and 13.7x her median (instagram.com/reel/DfncFBZP3Qz, /DfpW8GfjtMz).",
-  "action": "Viral bet for the next batch: The one question most of us never ask at the GP. / You can ask your GP for a copy of your results. Most of us never do.",
-  "when": "Batch 3",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "Mum and ageing-parent moments get far above normal reach (viral watch 15 Nov). Carers Rights Day listed Thu 19 Nov",
-  "evidence": "@davinamccall Long Lost Family mum Reel 12.4x median (27,821); @drmaryclaire post about her mum 10.6x (29,669); @libbystevenson.wellbeing ageing poem Reel 2.1x.",
-  "action": "Viral bet for the next batch: You finish work, then you ring your mum. That's a second shift too. / The call to your mum on the drive home counts as work.",
-  "when": "Batch 3",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "Viral watch 1 Dec: 'stop apologising for asking for help' gets far above normal reach",
-  "evidence": "@drpunamkrishan 'wee sorry jar' Reel 16 Nov: 1,209 likes+comments vs her median 56 (21.6x). https://www.instagram.com/reel/Dfz2z23Ic3i/",
-  "action": "Viral bet for the next batch: Count how many times you said sorry today for asking for help.",
-  "when": "Batch 4",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "Viral watch 1 Dec: December 'who makes the magic' mental load and time with the people you love",
-  "evidence": "@melrobbins funeral/time-with-people Reel 22 Nov: 79,494 vs median 11,267 (7.1x) https://www.instagram.com/reel/DgBXfJolU0W/ ; festive mental load TikToks covered by Yahoo UK and The Week",
-  "action": "Viral bet for the next batch: Christmas doesn't happen. Someone makes it happen.",
-  "when": "Batch 4",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "Viral watch 1 Dec: strength in midlife ('muscle is your life insurance') is the biggest outlier in the swipe file",
-  "evidence": "@whatthemenopause carousel 26 Nov: 8,403 vs median 52 (160x) https://www.instagram.com/p/DgOSeZMjDT6/ ; @drmaryclaire 20-minute dumbbell Reel 28 Nov: 18,877 vs median 1,379 (13.7x)",
-  "action": "Viral bet for the next batch: Two dumbbells, ten minutes, after work. That's the whole plan. (NEEDS SECOND READ)",
-  "when": "Batch 4",
-  "status": "Planned"
- }
+  {
+    "area": "How we're doing",
+    "finding": "Carousels and statics reach almost nobody (0 to 4 accounts each)",
+    "evidence": "9 feed posts, 3 to 13 Nov: average reach about 1.6. Reels average about 70",
+    "action": "Batch 3: all 6 posts are Reels until we pass 500 followers",
+    "when": "Batch 3 (22 Nov)",
+    "status": "Approved for Batch 3"
+  },
+  {
+    "area": "How we're doing",
+    "finding": "People leave our Reels within 2 to 3 seconds",
+    "evidence": "Average watch 2.0 to 3.0s on 7 of 9 Reels. The one exception, R9 (\"You'd never let your best friend work until 10pm\"), held 5.7s",
+    "action": "Movement and the hook on screen in the first half-second; 6 to 8 second Reels that loop; more unfairness-contrast hooks like R9",
+    "when": "Batch 3",
+    "status": "Approved for Batch 3"
+  },
+  {
+    "area": "How we're doing",
+    "finding": "No shares, saves or follows from any of 18 posts",
+    "evidence": "Insights 3 to 13 Nov",
+    "action": "End every Reel with a reason to send it (\"Send this to the friend who...\") and a reason to follow (\"Follow for the 90-second version\")",
+    "when": "Batch 3",
+    "status": "Approved for Batch 3"
+  },
+  {
+    "area": "How we're doing",
+    "finding": "Upload failures made R9 go out 115 minutes late",
+    "evidence": "Instagram rejected two upload attempts on 12 Nov",
+    "action": "Poster now retries a failed upload twice in the same run",
+    "when": "Done, 13 Nov",
+    "status": "Done"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Asking her about her own experience in the first line",
+    "evidence": "Up to 355x the account's normal engagement (competitor pull, 4 Nov)",
+    "action": "First-line questions in every batch: R6, C6, C9, R16",
+    "when": "Batch 2, 8 to 21 Nov",
+    "status": "In use"
+  },
+  {
+    "area": "Works for others",
+    "finding": "\"Anyone else?\" recognition Reels with humour",
+    "evidence": "Up to 298x normal",
+    "action": "Two humour Reels per batch: R5, R12",
+    "when": "Batch 2",
+    "status": "In use"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Comment a keyword to get something useful by DM",
+    "evidence": "36x to 156x normal on @dr_naomipotter",
+    "action": "RESET on our most useful posts: C2, R3, C6, R14",
+    "when": "Batch 1 and 2",
+    "status": "In use"
+  },
+  {
+    "area": "Works for others",
+    "finding": "The founder's own personal stories",
+    "evidence": "5x to 21x normal",
+    "action": "S2 and R17 went out as stand-ins. Claude asks you questions in chat on Tue 10 Nov at 20:15, works out the approach with you, then writes the post, Reel or Story for Batch 3",
+    "when": "Tue 10 Nov 20:15 chat, then Batch 3",
+    "status": "Scheduled"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Bold one-line statement graphics",
+    "evidence": "3x to 4x normal (@nedratawwab)",
+    "action": "Statics S1 to S4",
+    "when": "Batch 2",
+    "status": "In use"
+  },
+  {
+    "area": "Works for others",
+    "finding": "The hook matters more than the format",
+    "evidence": "Median across accounts: Reels 1.07x, statics 1.05x, carousels 0.87x",
+    "action": "Hook rules in the hooks playbook for every post",
+    "when": "Every batch",
+    "status": "In use"
+  },
+  {
+    "area": "How we're doing",
+    "finding": "Reels reach new people; carousels mostly reach no one yet",
+    "evidence": "Reels R1, R2, R3 reached 143, 76 and 41 accounts; carousels reached 1 to 4 (8 Nov)",
+    "action": "Keep a Reel every day; give carousels a Reel-style first slide and share each to Stories",
+    "when": "Batch 3",
+    "status": "Planned"
+  },
+  {
+    "area": "How we're doing",
+    "finding": "Distribution is the bottleneck, not the content",
+    "evidence": "6 followers on 8 Nov after 7 posts",
+    "action": "10 outbound comments a day, personal Story shares, fast replies, collab posts",
+    "when": "Now",
+    "status": "Your daily jobs"
+  },
+  {
+    "area": "How we're doing",
+    "finding": "Viewers leave our Reels early",
+    "evidence": "Average watch time 4.1s (R1), 3.7s (R2), 2.0s (R3) on 16-second Reels (8 Nov)",
+    "action": "Hook in the first 2 seconds, faster cuts (1.5 to 2 seconds a card), loop the ending",
+    "when": "Batch 3",
+    "status": "Planned"
+  },
+  {
+    "area": "How we're doing",
+    "finding": "Posts went out up to 70 minutes late",
+    "evidence": "GitHub's free timer fires every 40 to 60 minutes",
+    "action": "The poster now waits for the exact slot",
+    "when": "8 Nov",
+    "status": "Done"
+  },
+  {
+    "area": "To improve",
+    "finding": "Stories are not posting yet",
+    "evidence": "0 Stories so far; the plan says 3 to 5 a day",
+    "action": "Make Story frames with each batch; the scheduler posts them",
+    "when": "Batch 3, or sooner if you approve a set",
+    "status": "Planned"
+  },
+  {
+    "area": "To improve",
+    "finding": "Trial Reels are locked",
+    "evidence": "Instagram said not enough followers (4 Nov). Needs 1,000 followers and a public account (Adam Mosseri, July 2025); some 2026 guides say 200 for professional accounts",
+    "action": "Claude tries again at 200 followers, then at 1,000, and switches trial Reels on for reach Reels as soon as Instagram allows",
+    "when": "At 200 followers, then 1,000",
+    "status": "Waiting for Instagram"
+  },
+  {
+    "area": "To improve",
+    "finding": "No collab posts yet",
+    "evidence": "Collabs reach another account's whole audience",
+    "action": "Claude shortlists 5 small accounts (1k to 20k); you send the message",
+    "when": "Batch 3",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Overload recognition: 'so stressed every little thing sets me off' told as one small real moment (viral watch 15 Nov)",
+    "evidence": "@melrobbins Reel 10 Nov, 92,783 likes+comments, 8.9x her median (instagram.com/reel/DfkCIp7kZf1). @nedratawwab one-line truth posts 3.6 to 5.4x median.",
+    "action": "Viral bet for the next batch: It was never about the dishwasher. / You're not short-tempered. It's 7pm and you're still on duty.",
+    "when": "Batch 3",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "'The test every woman should ask about' plus a comment keyword (viral watch 15 Nov). Ours: GP-question framing + RESET. NEEDS SECOND READ",
+    "evidence": "@melrobbins two Reels 11 and 12 Nov, 225,655 and 143,559 likes+comments, 21.5x and 13.7x her median (instagram.com/reel/DfncFBZP3Qz, /DfpW8GfjtMz).",
+    "action": "Viral bet for the next batch: The one question most of us never ask at the GP. / You can ask your GP for a copy of your results. Most of us never do.",
+    "when": "Batch 3",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Mum and ageing-parent moments get far above normal reach (viral watch 15 Nov). Carers Rights Day listed Thu 19 Nov",
+    "evidence": "@davinamccall Long Lost Family mum Reel 12.4x median (27,821); @drmaryclaire post about her mum 10.6x (29,669); @libbystevenson.wellbeing ageing poem Reel 2.1x.",
+    "action": "Viral bet for the next batch: You finish work, then you ring your mum. That's a second shift too. / The call to your mum on the drive home counts as work.",
+    "when": "Batch 3",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Viral watch 1 Dec: 'stop apologising for asking for help' gets far above normal reach",
+    "evidence": "@drpunamkrishan 'wee sorry jar' Reel 16 Nov: 1,209 likes+comments vs her median 56 (21.6x). https://www.instagram.com/reel/Dfz2z23Ic3i/",
+    "action": "Viral bet for the next batch: Count how many times you said sorry today for asking for help.",
+    "when": "Batch 4",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Viral watch 1 Dec: December 'who makes the magic' mental load and time with the people you love",
+    "evidence": "@melrobbins funeral/time-with-people Reel 22 Nov: 79,494 vs median 11,267 (7.1x) https://www.instagram.com/reel/DgBXfJolU0W/ ; festive mental load TikToks covered by Yahoo UK and The Week",
+    "action": "Viral bet for the next batch: Christmas doesn't happen. Someone makes it happen.",
+    "when": "Batch 4",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Viral watch 1 Dec: strength in midlife ('muscle is your life insurance') is the biggest outlier in the swipe file",
+    "evidence": "@whatthemenopause carousel 26 Nov: 8,403 vs median 52 (160x) https://www.instagram.com/p/DgOSeZMjDT6/ ; @drmaryclaire 20-minute dumbbell Reel 28 Nov: 18,877 vs median 1,379 (13.7x)",
+    "action": "Viral bet for the next batch: Two dumbbells, ten minutes, after work. That's the whole plan. (NEEDS SECOND READ)",
+    "when": "Batch 4",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Viral watch 15 Dec: funny 'me' Reels (one relatable line, a face or scene, humour) far outperform earnest recognition. Apply to the December third shift.",
+    "evidence": "@whatthemenopause Reels: 12,470 likes+comments (287x her median) https://www.instagram.com/reel/DfnFNdysJsH/ and 9,907 (228x) https://www.instagram.com/reel/DglGRnlsNz2/. Bath/Melbourne study, J Marriage & Family 2024: mothers handle 71% of household mental-load tasks, fathers 45%.",
+    "action": "Viral bet for the next batch: Me at 11pm. Wrapping presents I chose, for a lunch I'm cooking, that I'm also meant to enjoy.",
+    "when": "Batch 5",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Viral watch 15 Dec: strength reframed as the long game ('muscle is your life insurance') is the top health outlier and matches our own best Reel (strength myth, 173 views). NEEDS SECOND READ if bones or menopause are named.",
+    "evidence": "@whatthemenopause carousel 12,040 (277x median) https://www.instagram.com/p/DgOSeZMjDT6/; osteoporosis carousel 7,208 (166x) https://www.instagram.com/p/DggTkgqDMpz/. NHS: strength work on at least 2 days a week, carrying heavy shopping counts. ROS: one in two women over 50 will break a bone because of osteoporosis.",
+    "action": "Viral bet for the next batch: Carrying the Christmas food shop counts as strength work. The NHS says so.",
+    "when": "Batch 5",
+    "status": "Planned"
+  },
+  {
+    "area": "Works for others",
+    "finding": "Viral watch 15 Dec: short permission lines about saying no outperform in December. Needs the why and a script to say, not a bare quote (Sylwia, 13 Dec).",
+    "evidence": "@nedratawwab 'After the no, life goes on' 25,744 (6.0x) https://www.instagram.com/p/DfqUn8vvhNA/; Reel 19,045 (4.5x) https://www.instagram.com/reel/Dgu0yCcB8gl/; @drmaryclaire 8,578 (4.7x) https://www.instagram.com/p/Dgqsf3xCBnx/.",
+    "action": "Viral bet for the next batch: Every yes you give in December is borrowed from January.",
+    "when": "Batch 5",
+    "status": "Planned"
+  }
 ]

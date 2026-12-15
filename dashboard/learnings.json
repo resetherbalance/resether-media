@@ -33,22 +33,6 @@
  },
  {
   "area": "Works for others",
-  "finding": "@life.withkate (491k): text-heavy single-image posts with a strong opinion or a myth set straight",
-  "evidence": "\"I won't stop talking about this\" 6x her usual, 2,419 comments; \"Let's set the record straight\" 4x (API pull, 8 Nov). Her treatment claims are off-limits for us",
-  "action": "Test text-heavy single-image posts and myth posts at 19:30 (T18); hooks in brand/HOOKS-bank-new-topics.md",
-  "when": "From Batch 3, or this week if you approve swaps",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
-  "finding": "One confident habit statement and \"what were your first symptoms?\" are the two biggest winners in our niche",
-  "evidence": "423x and 356x on @whatthemenopause (pull of 6 Nov)",
-  "action": "Hooks written for every new topic (nervous system, cortisol, blood sugar, eating, exercise, mitochondria, ferritin, symptoms, research)",
-  "when": "Batch 3, or this week if you approve swaps",
-  "status": "Planned"
- },
- {
-  "area": "Works for others",
   "finding": "Asking her about her own experience in the first line",
   "evidence": "Up to 355x the account's normal engagement (competitor pull, 4 Nov)",
   "action": "First-line questions in every batch: R6, C6, C9, R16",
@@ -197,6 +181,30 @@
   "evidence": "@whatthemenopause carousel 26 Nov: 8,403 vs median 52 (160x) https://www.instagram.com/p/DgOSeZMjDT6/ ; @drmaryclaire 20-minute dumbbell Reel 28 Nov: 18,877 vs median 1,379 (13.7x)",
   "action": "Viral bet for the next batch: Two dumbbells, ten minutes, after work. That's the whole plan. (NEEDS SECOND READ)",
   "when": "Batch 4",
+  "status": "Planned"
+ },
+ {
+  "area": "Works for others",
+  "finding": "Viral watch 15 Dec: funny 'me' Reels (one relatable line, a face or scene, humour) far outperform earnest recognition. Apply to the December third shift.",
+  "evidence": "@whatthemenopause Reels: 12,470 likes+comments (287x her median) https://www.instagram.com/reel/DfnFNdysJsH/ and 9,907 (228x) https://www.instagram.com/reel/DglGRnlsNz2/. Bath/Melbourne study, J Marriage & Family 2024: mothers handle 71% of household mental-load tasks, fathers 45%.",
+  "action": "Viral bet for the next batch: Me at 11pm. Wrapping presents I chose, for a lunch I'm cooking, that I'm also meant to enjoy.",
+  "when": "Batch 5",
+  "status": "Planned"
+ },
+ {
+  "area": "Works for others",
+  "finding": "Viral watch 15 Dec: strength reframed as the long game ('muscle is your life insurance') is the top health outlier and matches our own best Reel (strength myth, 173 views). NEEDS SECOND READ if bones or menopause are named.",
+  "evidence": "@whatthemenopause carousel 12,040 (277x median) https://www.instagram.com/p/DgOSeZMjDT6/; osteoporosis carousel 7,208 (166x) https://www.instagram.com/p/DggTkgqDMpz/. NHS: strength work on at least 2 days a week, carrying heavy shopping counts. ROS: one in two women over 50 will break a bone because of osteoporosis.",
+  "action": "Viral bet for the next batch: Carrying the Christmas food shop counts as strength work. The NHS says so.",
+  "when": "Batch 5",
+  "status": "Planned"
+ },
+ {
+  "area": "Works for others",
+  "finding": "Viral watch 15 Dec: short permission lines about saying no outperform in December. Needs the why and a script to say, not a bare quote (Sylwia, 13 Dec).",
+  "evidence": "@nedratawwab 'After the no, life goes on' 25,744 (6.0x) https://www.instagram.com/p/DfqUn8vvhNA/; Reel 19,045 (4.5x) https://www.instagram.com/reel/Dgu0yCcB8gl/; @drmaryclaire 8,578 (4.7x) https://www.instagram.com/p/Dgqsf3xCBnx/.",
+  "action": "Viral bet for the next batch: Every yes you give in December is borrowed from January.",
+  "when": "Batch 5",
   "status": "Planned"
  }
 ]
